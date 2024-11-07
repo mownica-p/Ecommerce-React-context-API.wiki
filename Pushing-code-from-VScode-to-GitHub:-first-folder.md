@@ -2,7 +2,7 @@ How to Push Folders From Local PC to GitHub using Git commands:
 
 step 1: create a repository in GitHub
 
-step 2: Give these git commands to push vscode code in project directory terminal
+step 2: Give these git commands in project directory terminal
    
   * PS D:\React_code\Ecommerce-App> git init
   * PS D:\React_code\Ecommerce-App> git add .
